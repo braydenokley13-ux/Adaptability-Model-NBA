@@ -1,0 +1,254 @@
+[
+  {
+    "feature": "age30_PER",
+    "importance": 0.1124035964434017,
+    "importancePct": 11.240359644340176,
+    "cumulativePct": 11.240359644340176
+  },
+  {
+    "feature": "age30_WS_48",
+    "importance": 0.0852632773406646,
+    "importancePct": 8.526327734066463,
+    "cumulativePct": 19.76668737840664
+  },
+  {
+    "feature": "age30_MP",
+    "importance": 0.0779295925045669,
+    "importancePct": 7.792959250456692,
+    "cumulativePct": 27.559646628863334
+  },
+  {
+    "feature": "age30_BPM",
+    "importance": 0.0654533757726308,
+    "importancePct": 6.54533757726308,
+    "cumulativePct": 34.10498420612642
+  },
+  {
+    "feature": "adaptation_velocity_USG",
+    "importance": 0.0464404336843354,
+    "importancePct": 4.6440433684335485,
+    "cumulativePct": 38.74902757455997
+  },
+  {
+    "feature": "delta_ASTpct_31",
+    "importance": 0.0428189391386921,
+    "importancePct": 4.2818939138692125,
+    "cumulativePct": 43.03092148842918
+  },
+  {
+    "feature": "delta_USGpct_33",
+    "importance": 0.0423987715515355,
+    "importancePct": 4.239877155153557,
+    "cumulativePct": 47.27079864358274
+  },
+  {
+    "feature": "age30_TSpct",
+    "importance": 0.0383865722260053,
+    "importancePct": 3.838657222600534,
+    "cumulativePct": 51.10945586618327
+  },
+  {
+    "feature": "delta_3PAr_32",
+    "importance": 0.0342232867569475,
+    "importancePct": 3.4223286756947533,
+    "cumulativePct": 54.53178454187802
+  },
+  {
+    "feature": "total_USGpct_change",
+    "importance": 0.0335128014175275,
+    "importancePct": 3.3512801417527576,
+    "cumulativePct": 57.88306468363078
+  },
+  {
+    "feature": "career_avg_BPM",
+    "importance": 0.0314519869880711,
+    "importancePct": 3.145198698807119,
+    "cumulativePct": 61.0282633824379
+  },
+  {
+    "feature": "delta_ASTpct_32",
+    "importance": 0.0270092634369671,
+    "importancePct": 2.7009263436967137,
+    "cumulativePct": 63.72918972613461
+  },
+  {
+    "feature": "delta_MP_31",
+    "importance": 0.0219946287518109,
+    "importancePct": 2.1994628751811,
+    "cumulativePct": 65.92865260131572
+  },
+  {
+    "feature": "career_high_USG",
+    "importance": 0.0219268934734691,
+    "importancePct": 2.192689347346916,
+    "cumulativePct": 68.12134194866263
+  },
+  {
+    "feature": "age30_USGpct",
+    "importance": 0.0216494260087576,
+    "importancePct": 2.1649426008757664,
+    "cumulativePct": 70.2862845495384
+  },
+  {
+    "feature": "delta_PER_33",
+    "importance": 0.0193849672062924,
+    "importancePct": 1.9384967206292492,
+    "cumulativePct": 72.22478127016764
+  },
+  {
+    "feature": "delta_3PAr_31",
+    "importance": 0.019054905296703,
+    "importancePct": 1.9054905296703064,
+    "cumulativePct": 74.13027179983794
+  },
+  {
+    "feature": "delta_WS_48_32",
+    "importance": 0.0187260139942724,
+    "importancePct": 1.8726013994272497,
+    "cumulativePct": 76.0028731992652
+  },
+  {
+    "feature": "delta_USGpct_32",
+    "importance": 0.0171017614127289,
+    "importancePct": 1.7101761412728942,
+    "cumulativePct": 77.71304934053809
+  },
+  {
+    "feature": "total_TSpct_change",
+    "importance": 0.0170962907113067,
+    "importancePct": 1.709629071130674,
+    "cumulativePct": 79.42267841166877
+  },
+  {
+    "feature": "delta_MP_33",
+    "importance": 0.0154515724483961,
+    "importancePct": 1.545157244839615,
+    "cumulativePct": 80.96783565650838
+  },
+  {
+    "feature": "age30_ASTpct",
+    "importance": 0.0154041433503001,
+    "importancePct": 1.5404143350300123,
+    "cumulativePct": 82.50824999153839
+  },
+  {
+    "feature": "delta_BPM_32",
+    "importance": 0.0148166009798864,
+    "importancePct": 1.4816600979886416,
+    "cumulativePct": 83.98991008952703
+  },
+  {
+    "feature": "delta_TSpct_33",
+    "importance": 0.0147530794355774,
+    "importancePct": 1.4753079435577414,
+    "cumulativePct": 85.46521803308477
+  },
+  {
+    "feature": "delta_PER_31",
+    "importance": 0.0136250083352464,
+    "importancePct": 1.3625008335246491,
+    "cumulativePct": 86.82771886660942
+  },
+  {
+    "feature": "delta_TSpct_32",
+    "importance": 0.0131020310805455,
+    "importancePct": 1.3102031080545535,
+    "cumulativePct": 88.13792197466397
+  },
+  {
+    "feature": "delta_TSpct_31",
+    "importance": 0.0121383289111856,
+    "importancePct": 1.2138328911185696,
+    "cumulativePct": 89.35175486578254
+  },
+  {
+    "feature": "delta_PER_32",
+    "importance": 0.0115095394578165,
+    "importancePct": 1.150953945781658,
+    "cumulativePct": 90.5027088115642
+  },
+  {
+    "feature": "delta_WS_48_33",
+    "importance": 0.0109901127706851,
+    "importancePct": 1.099011277068519,
+    "cumulativePct": 91.6017200886327
+  },
+  {
+    "feature": "age30_3PAr",
+    "importance": 0.0096534928904134,
+    "importancePct": 0.9653492890413408,
+    "cumulativePct": 92.56706937767404
+  },
+  {
+    "feature": "delta_BPM_31",
+    "importance": 0.0095038734377714,
+    "importancePct": 0.9503873437771484,
+    "cumulativePct": 93.5174567214512
+  },
+  {
+    "feature": "delta_BPM_33",
+    "importance": 0.009353382364882,
+    "importancePct": 0.9353382364882038,
+    "cumulativePct": 94.4527949579394
+  },
+  {
+    "feature": "seasons_at_30",
+    "importance": 0.0087558634435861,
+    "importancePct": 0.8755863443586167,
+    "cumulativePct": 95.32838130229804
+  },
+  {
+    "feature": "position_code",
+    "importance": 0.0079876582226005,
+    "importancePct": 0.7987658222600532,
+    "cumulativePct": 96.12714712455808
+  },
+  {
+    "feature": "total_ASTpct_change",
+    "importance": 0.007944101439674,
+    "importancePct": 0.7944101439674094,
+    "cumulativePct": 96.92155726852548
+  },
+  {
+    "feature": "delta_MP_32",
+    "importance": 0.0065814127779636,
+    "importancePct": 0.6581412777963604,
+    "cumulativePct": 97.57969854632184
+  },
+  {
+    "feature": "delta_3PAr_33",
+    "importance": 0.0062900710575987,
+    "importancePct": 0.6290071057598741,
+    "cumulativePct": 98.20870565208172
+  },
+  {
+    "feature": "delta_WS_48_31",
+    "importance": 0.0054470784891796,
+    "importancePct": 0.54470784891797,
+    "cumulativePct": 98.75341350099968
+  },
+  {
+    "feature": "delta_ASTpct_33",
+    "importance": 0.004259296153867,
+    "importancePct": 0.425929615386701,
+    "cumulativePct": 99.1793431163864
+  },
+  {
+    "feature": "adaptation_velocity_3PAr",
+    "importance": 0.0042284367839655,
+    "importancePct": 0.4228436783965574,
+    "cumulativePct": 99.60218679478297
+  },
+  {
+    "feature": "delta_USGpct_31",
+    "importance": 0.0027980330388125,
+    "importancePct": 0.2798033038812545,
+    "cumulativePct": 99.8819900986642
+  },
+  {
+    "feature": "total_3PAr_change",
+    "importance": 0.0011800990133579,
+    "importancePct": 0.1180099013357997,
+    "cumulativePct": 100.0
+  }
+]
